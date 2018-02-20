@@ -2,8 +2,8 @@
 
 * [[step1]]
 * [[step2]]
-* [[step2]]
+* [[step3]]
    * [[stepn]]
-   * [[stepn2]]
+   * [[stepn-2]]
 
    
