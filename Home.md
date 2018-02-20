@@ -14,4 +14,4 @@ Welcome to the testing1 wiki!
 
 [[HOME]]
 
-[[here|https://github.com/eliabic/tutortial/wiki/HOME] 
+[[here|https://github.com/eliabic/tutortial/wiki/HOME]]
